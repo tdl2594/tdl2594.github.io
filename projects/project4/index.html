@@ -5,43 +5,204 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home | Aurora Art Museum</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="./images/favicon/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="./images/favicon/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="./images/favicon/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./images/favicon/favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Aurora Art Museum" />
+    <link rel="manifest" href="./images/favicon/favicon/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sigmar&display=swap" rel="stylesheet">
 </head>
-
 
 <body>
     <header>
         <nav>
-            <div id="top-nav">
-
+            <a href="index.html"><img src="images/logo/Primary_reverse_FC.webp" alt="Aurora Art Museum Logo"></a>
+            <div id="right-nav">
+                <div id="top-nav">
+                    <div id="button-box">
+                        <a href="plan-visit.html"><div class="orange-button">Plan a Visit</div></a>
+                        <a href="join-give.html"><div class="blue-button">Join &amp; Give</div></a>
+                    </div>
+                </div>
+                <div id="bottom-nav">
+                   <div id="nav-links">
+                        <a href="index.html" class="active">Home</a>
+                        <a href="exhibitions.html">Exhibitions</a>
+                        <a href="collections.html">Collections</a>
+                        <a href="events.html">Events</a>
+                        <a href="education.html">Education</a>
+                        <a href="about.html">About</a>
+                   </div>
+                </div>
             </div>
-            <div id=""bottom-nav>
-
-            </div>
+            <button id="menu-toggle">☰</button>
         </nav>
     </header>
+
     <main>
-        <div id="hero"></div>
+        <section id="hero">
+            <h1>Where art illuminates, challenges, and inspires.</h1>
+        </section>
+
+        <section id="info-nav">
+            <div class="info-box">
+                <h4>Admissions</h4>
+                <p>
+                    Adults: $12<br>
+                    Students &amp; Seniors: $8<br>
+                    Children under 12: Free<br>
+                    Members: Free
+                </p>
+            </div>
+
+            <div class="info-box">
+                <h4>Hours</h4>
+                <p>
+                    Tuesday – Friday: 10am – 6pm<br>
+                    Saturday: 10am – 8pm<br>
+                    Sunday: 12pm – 5pm<br>
+                    Mondays: Closed
+                </p>
+            </div>
+
+            <div class="info-box">
+                <h4>Memberships</h4>
+                <p>
+                    Individual: $60/year<br>
+                    Dual/Family: $100/year<br>
+                    Patron: $250/year<br>
+                    Benefactor: $500/year
+                </p>
+            </div>
+
+            <div class="info-box">
+                <h4>Amenities</h4>
+                <p>
+                    Cafe &amp; Sculpture Garden<br>
+                    Gift Shop<br>
+                    Accessible Facilities
+                </p>
+            </div>
+        </section>
+
+        <section id="featured">
+
+            <h2>Featured Exhibitions</h2>
+
+            <div class="featured-row">
+
+                <div class="featured-text">
+                    <h3>Light &amp; Shadow</h3>
+                    <div><p>A collection of immersive installations
+                    exploring perception, contrast, and form.</p></div>
+                    <a href="#" class="orange-button">Learn More</a>
+                </div>
+
+                <img class="featured-image"
+                    src="images/light-shadow.webp"
+                    alt="Immersive light and shadow installation">
+            </div>
+
+            <div class="featured-row-reverse">
+                <div class="featured-text">
+                    <h3>Local Visions:</h3>
+                    <p>Celebrating the vibrant talent within
+                    our own community.</p>
+                    <a href="#" class="orange-button">Learn More</a>
+                </div>
+
+                <img class="featured-image"
+                    src="images/local-visions.webp"
+                    alt="Landscape painting">
+            </div>
+        </section>
+
         <section id="review">
+            
+                <h4>What Our Visitors Are Saying</h4>
+        
             <div id="review-container">
                 <div class="review-block">
-                    <p>Ash Ketchum</p>
+                    <p><b>-Ash Ketchum</b></p>
                     <p>Beautiful exhibits and a welcoming atmosphere! The artwork was inspiring, and there was something interesting around every corner.</p>
                 </div>
                 <div class="review-block">
-                    <p>Brenda Song</p>
+                    <p><b>-Brenda Song</b></p>
                     <p>A fantastic place to spend an afternoon. The galleries are thoughtfully arranged, and the staff made our visit even better.</p>
                 </div>
                 <div class="review-block">
-                    <p>Paul Heyman</p>
-                    <p>A fantastic place to spend an afternoon. The galleries are thoughtfully arranged, and the staff made our visit even better.</p>
+                    <p><b>-Paul Heyman</b></p>
+                    <p>“My family loved visiting! The interactive exhibits kept the kids engaged, and we’re already planning our next trip.”</p>
                 </div>
             </div>
         </section>
-        <footer>
-            <div id="left-footer"></div>
-            <div id="middle-footer"></div>
-            <div id="right-footer"></div>
-        </footer>
-    </main>    
+    </main>
+
+    <footer>
+        <div id="footer-container">
+            <div id="left-footer">
+                    <h4>Aurora Art Museum</h4>
+                    <div><p>A contemporary cultural hub dedicated to
+                    celebrating creativity, fostering dialogue,
+                    and connecting communities through the
+                    power of art.</p></div>
+            </div>
+             <div id="middle-footer">
+                    <h4>Location</h4>
+                    <p>300 North Street<br>
+                    Harrisburg, PA 17120</p>
+            </div>
+            <div id="right-footer">
+                    <h4>Hours</h4>
+                    <p>
+                        Monday: Closed<br>
+                        Tuesday – Friday: 10am – 6pm<br>
+                        Saturday: 10am – 8pm<br>
+                        Sunday: 12pm – 5pm
+                    </p>
+            </div>
+        </div>
+
+        <div id="footer-contact">
+                <a href="#">Contact Us: info@auroraartmuseum.test</a>
+        </div>
+
+        <div id="social-links">
+            <a href="https://www.youtube.com">
+                <img src="images/socials/Vector-2_youtube.svg" alt="YouTube">
+            </a>
+            <a href="https://www.facebook.com">
+                <img src="images/socials/Vector-2_facebook.svg" alt="Facebook">
+            </a>
+            <a href="https://www.instagram.com">
+                <img src="images/socials/Vector-2_instagram.svg" alt="Instagram">
+            </a>
+            <a href="https://www.linkedin.com">
+                <img src="images/socials/Vector-2_linkedin.svg" alt="LinkedIn">
+            </a>
+            <a href="https://www.x.com">
+                <img src="images/socials/Vector-2_twitter.svg" alt="Twitter">
+            </a>
+        </div>
+    </footer>
+    <script>
+    const menuToggle = document.getElementById("menu-toggle");
+
+if (menuToggle) {
+    menuToggle.addEventListener("click", function () {
+        document.body.classList.toggle("nav-open");
+
+        if (document.body.classList.contains("nav-open")) {
+            menuToggle.innerHTML = "x";
+        } else {
+            menuToggle.innerHTML = "☰";
+        }
+    });
+}
+    
+</script>
 </body>
 </html>

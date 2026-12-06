@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Aurora Art Museum</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="./images/favicon/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="./images/favicon/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="./images/favicon/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./images/favicon/favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Aurora Art Museum" />
+    <link rel="manifest" href="./images/favicon/favicon/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sigmar&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html"><img src="images/logo/Primary_reverse_FC.webp" alt="Aurora Art Museum Logo"></a>
+            <div id="right-nav">
+                <div id="top-nav">
+                    <div id="button-box">
+                        <a href="plan-visit.html"><div class="orange-button">Plan a Visit</div></a>
+                        <a href="join-give.html"><div class="blue-button">Join &amp; Give</div></a>
+                    </div>
+                </div>
+                <div id="bottom-nav">
+                   <div id="nav-links">
+                        <a href="index.html">Home</a>
+                        <a href="exhibitions.html">Exhibitions</a>
+                        <a href="collections.html">Collections</a>
+                        <a href="events.html">Events</a>
+                        <a href="education.html">Education</a>
+                        <a href="about.html" class="active">About</a>
+                   </div>
+                </div>
+            </div>
+            <button id="menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero5">
+            <h1>About Us</h1>
+        </section>
+
+        <section id="about-us-main">
+            <div id="about-container-main">
+                <h3>Welcome to the Aurora Art Museum</h3>
+                <div id="about-text-main">
+                    <p>We are a contemporary cultural hub dedicated to celebrating creativity, fostering dialogue, and connecting communities through the power of art. Founded in 1998, the museum has grown into one of the region’s most dynamic art spaces, offering a balance of local innovation and global perspectives</p>
+                </div>
+            </div>
+
+            <div class="about-container">
+                <h4 style="color: #D77002;">Our Mission</h4>
+                <div class="about-text">
+                    <p>We believe art has the power to illuminate, challenge, and inspire. Our mission is to provide a space where diverse voices are represented, ideas are exchanged, and every visitor feels a sense of belonging.</p>
+                </div>
+            </div>
+
+            <div class="about-container">
+                <h4 style="color: #D77002;">What We Showcase</h4>
+                <div class="about-text">
+                    <p>From groundbreaking contemporary installations to timeless works on canvas, the Aurora Art Museum curates exhibitions that highlight both established and emerging artists. With rotating exhibits, interactive installations, and a permanent collection featuring over 2,000 pieces, every visit offers something new to explore.</p>
+                </div>
+            </div>
+
+            <div class="about-container">
+                <h4 style="color: #D77002;">Our Community</h4>
+                <div class="about-text">
+                    <p>The museum is more than a gallery—it’s a gathering place. Through educational programs, artist talks, family workshops, and community partnerships, we strive to make art accessible to all. Whether you’re an art student, a curious traveler, or a family looking for inspiration, the Aurora Art Museum has something for you.</p>
+                </div>
+            </div>
+
+            <div class="about-container">
+                <h4 style="color: #D77002;">A Place to Explore</h4>
+                <div class="about-text">
+                    <p>Located in the heart of downtown, the museum’s light-filled galleries, sculpture garden, and café offer visitors a welcoming environment to slow down, reflect, and engage. Our goal is not only to exhibit art but to create meaningful experiences that stay with you long after you leave.</p>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <div id="footer-container">
+            <div id="left-footer">
+                    <h4>Aurora Art Museum</h4>
+                    <div><p>A contemporary cultural hub dedicated to
+                    celebrating creativity, fostering dialogue,
+                    and connecting communities through the
+                    power of art.</p></div>
+            </div>
+             <div id="middle-footer">
+                    <h4>Location</h4>
+                    <p>300 North Street<br>
+                    Harrisburg, PA 17120</p>
+            </div>
+            <div id="right-footer">
+                    <h4>Hours</h4>
+                    <p>
+                        Monday: Closed<br>
+                        Tuesday – Friday: 10am – 6pm<br>
+                        Saturday: 10am – 8pm<br>
+                        Sunday: 12pm – 5pm
+                    </p>
+            </div>
+        </div>
+
+        <div id="footer-contact">
+                <a href="#">Contact Us: info@auroraartmuseum.test</a>
+        </div>
+
+        <div id="social-links">
+            <a href="https://www.youtube.com">
+                <img src="images/socials/Vector-2_youtube.svg" alt="YouTube">
+            </a>
+            <a href="https://www.facebook.com">
+                <img src="images/socials/Vector-2_facebook.svg" alt="Facebook">
+            </a>
+            <a href="https://www.instagram.com">
+                <img src="images/socials/Vector-2_instagram.svg" alt="Instagram">
+            </a>
+            <a href="https://www.linkedin.com">
+                <img src="images/socials/Vector-2_linkedin.svg" alt="LinkedIn">
+            </a>
+            <a href="https://www.x.com">
+                <img src="images/socials/Vector-2_twitter.svg" alt="Twitter">
+            </a>
+        </div>
+    </footer>
+    <script>
+    const menuToggle = document.getElementById("menu-toggle");
+
+    menuToggle.addEventListener("click", function () {
+
+        document.body.classList.toggle("nav-open");
+
+        if (document.body.classList.contains("nav-open")) {
+            menuToggle.innerHTML = "x";
+        } else {
+            menuToggle.innerHTML = "☰";
+        }
+    });
+</script>
+</body>
+</html>
