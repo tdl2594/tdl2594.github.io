@@ -93,6 +93,8 @@ h4 {
     background-color: #eea540;
     color: var(--forest-green);
     transition: background-color 0.3s ease;
+    align-self: flex-start;
+    width: fit-content;
 }
 .blue-button {
     background-color: var(--slate-blue);
